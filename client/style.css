@@ -1,0 +1,98 @@
+  html,body{height:100%;margin:0;background:#061226;overflow:hidden;font-family:Inter,system-ui,Arial}
+      #info{position:fixed;left:12px;top:12px;color:#fff;background:rgba(0,0,0,0.25);padding:8px 12px;border-radius:8px;font-size:13px}
+      #startBtn{display:inline-block;margin-left:8px;padding:6px 10px;border-radius:6px;background:#0ea5a4;color:#022;cursor:pointer}
+      canvas{display:block}
+      #mobile-controls {
+  position: fixed;
+  bottom: 10px;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  padding: 0 5%;
+  z-index: 10;
+  pointer-events: none; /* faqat tugmalarda ishlasin */
+}
+
+#mobile-controls .left-controls,
+#mobile-controls .right-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  pointer-events: auto;
+}
+
+#mobile-controls button {
+  width: 60px;
+  height: 60px;
+  font-size: 22px;
+  border: none;
+  border-radius: 12px;
+  background: rgba(0,0,0,0.6);
+  color: white;
+  touch-action: none;
+  user-select: none;
+}
+#joystick-container {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  width: 120px;
+  height: 120px;
+  z-index: 20;
+  touch-action: none;
+}
+
+#joystick-base {
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.1);
+  border: 2px solid #aaa;
+  border-radius: 50%;
+  position: relative;
+}
+
+#joystick-stick {
+  width: 50px;
+  height: 50px;
+  background: rgba(255, 255, 255, 0.5);
+  border-radius: 50%;
+  position: absolute;
+  left: 35px;
+  top: 35px;
+  transition: 0.05s linear;
+}
+ #hotbar {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 10px;
+    background: rgba(0,0,0,0.5);
+    padding: 10px 20px;
+    border-radius: 12px;
+  }
+  .slot {
+    width: 50px;
+    height: 50px;
+    background: #222;
+    border: 2px solid transparent;
+    border-radius: 8px;
+    color: white;
+    font-size: 28px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    user-select: none;
+    cursor: pointer;
+  }
+  .slot.selected {
+    border-color: #0ea5a4;
+    background: #0ea5a4;
+  }
+  @media(min-width: 750px) {
+    #joystick-container{
+      display: none;
+    }
+  }
